@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # vending-machine-data-pipeline
 Vending Machine Data Pipeline
 📌 Overview
@@ -45,6 +46,9 @@ Reduced processing time
 Faster query performance
 
 Scalable for large-scale data
+=======
+# data.san_francisco_bikeshare_de_assignment
+>>>>>>> 54e9d1e69f870a94ea0b62462272529ddc45a359
 =======
 # data.san_francisco_bikeshare_de_assignment
 >>>>>>> 54e9d1e69f870a94ea0b62462272529ddc45a359
